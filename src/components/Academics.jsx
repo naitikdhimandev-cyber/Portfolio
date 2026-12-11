@@ -12,6 +12,7 @@ const Academics = () => {
             { label: "Semester 1", value: "8.63 CGPA" },
             { label: "Semester 2", value: "8.81 CGPA" },
             { label: "Semester 3", value: "8.36 CGPA" },
+            { label: "Semester 4", value: "8.10 CGPA" }
         ],
         milestones: [
             { icon: ShieldCheck, title: "CEH (Certified Ethical Hacker)", tag: "CERTIFICATION" },
